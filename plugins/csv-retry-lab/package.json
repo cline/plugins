@@ -1,0 +1,18 @@
+{
+  "name": "csv-retry-lab",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Replay a CSV export with the same or a different request ID in a temporary SQLite database.",
+  "cline": {
+    "plugins": [
+      {
+        "paths": ["./index.ts"],
+        "capabilities": ["commands"]
+      }
+    ]
+  },
+  "dependencies": {
+    "@primitivesystemsdev/first-worker": "0.1.1"
+  }
+}
