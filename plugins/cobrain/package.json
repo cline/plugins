@@ -1,0 +1,20 @@
+{
+  "name": "cobrain",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Cline plugin that connects Cobrain, a persistent Markdown memory, and loads it at the start of a session.",
+  "cline": {
+    "plugins": [
+      {
+        "paths": [
+          "./index.ts"
+        ],
+        "capabilities": [
+          "rules",
+          "mcp"
+        ]
+      }
+    ]
+  }
+}
